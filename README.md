@@ -380,6 +380,7 @@ Agent memory architectures, knowledge graphs, and second-brain integrations.
 - [FalkorDB](https://github.com/FalkorDB/FalkorDB) - Ultra-fast graph database for AI agent knowledge.
 - [Graphiti](https://github.com/getzep/graphiti) - Real-time knowledge graph framework for AI agents.
 - [GraphRAG](https://github.com/microsoft/graphrag) - Graph-based retrieval augmented generation from Microsoft.
+- [helping.io](https://helping.io) - Hosted gateway with per-user memory that the model records under an app-chosen id and recalls in later conversations.
 - [Khoj](https://github.com/khoj-ai/khoj) - Personal AI assistant with long-term memory and knowledge search.
 - [LangMem](https://github.com/langchain-ai/langmem) - Memory management toolkit for building long-horizon agent systems.
 - [LightRAG](https://github.com/HKUDS/LightRAG) - Simple and fast RAG framework using graph structures.
